@@ -7,7 +7,7 @@
 		<TargetFrameworks>net10.0;net8.0;netstandard2.0</TargetFrameworks>
 		<Version>1.0.1</Version>
 
-		<PackageId>Smart.Settings</PackageId>
+		<PackageId>Smart.Throw</PackageId>
 		<Version>1.0.0</Version>
 		<Authors>Migs81</Authors>
 		<Description>A helper library to make throwing exceptions simpler, clearer, and more maintainable.</Description>
